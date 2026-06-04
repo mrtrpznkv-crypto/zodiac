@@ -1,0 +1,2921 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZODIAC — Каталог сетевого оборудования 2026</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --blue: #005BFF;
+      --navy: #0E1B3A;
+      --deep: #09162E;
+      --cyan: #19B5FF;
+      --surface: #F5F8FC;
+      --gray: #7A8599;
+      --white: #FFFFFF;
+      --text2: #D4DCE8;
+      --card-bg: rgba(255, 255, 255, 0.05);
+      --card-border: rgba(25, 181, 255, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: #000;
+      color: var(--white);
+    }
+
+    /* PAGE SYSTEM */
+    .page {
+      width: 794px;
+      min-height: 1123px;
+      margin: 0 auto 2px;
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+    }
+
+    .page-dark {
+      background: var(--deep);
+    }
+
+    .page-light {
+      background: var(--surface);
+      color: var(--navy);
+    }
+
+    .page-navy {
+      background: var(--navy);
+    }
+
+    /* GRID OVERLAY */
+    .grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0, 91, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 91, 255, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+    }
+
+    /* GLOW */
+    .glow-circle {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+    }
+
+    /* ==================== PAGE 1 — COVER ==================== */
+    #p1 {
+      background: var(--deep);
+    }
+
+    #p1 .hero-glow1 {
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(0, 91, 255, 0.35) 0%, transparent 70%);
+      top: -200px;
+      left: -150px;
+    }
+
+    #p1 .hero-glow2 {
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(25, 181, 255, 0.2) 0%, transparent 70%);
+      bottom: 100px;
+      right: -100px;
+    }
+
+    #p1 .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 28px 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      position: relative;
+      z-index: 10;
+    }
+
+    .logo-block {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #005BFF, #19B5FF);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -1px;
+    }
+
+    .logo-text {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      color: var(--white);
+    }
+
+    .top-bar-right {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .top-tag {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--cyan);
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+
+    #p1 .cover-main {
+      padding: 40px 48px 0;
+      position: relative;
+      z-index: 10;
+    }
+
+    #p1 .eyebrow {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #p1 .eyebrow::before {
+      content: '';
+      width: 24px;
+      height: 1px;
+      background: var(--cyan);
+    }
+
+    #p1 h1 {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--white);
+      max-width: 520px;
+      margin-bottom: 16px;
+    }
+
+    #p1 h1 span {
+      background: linear-gradient(90deg, var(--blue), var(--cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    #p1 .subtitle {
+      font-size: 13px;
+      color: var(--text2);
+      line-height: 1.6;
+      max-width: 420px;
+      font-weight: 400;
+      margin-bottom: 40px;
+    }
+
+    /* Devices composition */
+    #p1 .devices-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 0;
+      margin: 0 -48px;
+      position: relative;
+    }
+
+    .device-card-cover {
+      position: relative;
+      text-align: center;
+      padding: 30px 20px 0;
+    }
+
+    .device-card-cover .device-label {
+      font-size: 8px;
+      letter-spacing: 2.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 8px;
+    }
+
+    .device-card-cover .device-name {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .device-visual {
+      width: 200px;
+      height: 180px;
+      margin: 0 auto;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .device-visual-lg {
+      width: 260px;
+      height: 220px;
+    }
+
+    /* Router SVG visuals */
+    .router-svg {
+      filter: drop-shadow(0 0 30px rgba(0, 91, 255, 0.5));
+    }
+
+    .router-svg-accent {
+      filter: drop-shadow(0 0 30px rgba(25, 181, 255, 0.4));
+    }
+
+    #p1 .segments-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      z-index: 10;
+    }
+
+    .segment-item {
+      padding: 20px 28px;
+      border-right: 1px solid rgba(255, 255, 255, 0.06);
+      position: relative;
+    }
+
+    .segment-item:last-child {
+      border-right: none;
+    }
+
+    .segment-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      margin-bottom: 8px;
+    }
+
+    .segment-title {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .segment-model {
+      font-size: 9px;
+      font-weight: 500;
+      color: var(--gray);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .seg-home .segment-dot {
+      background: #4CAF8B;
+    }
+
+    .seg-biz .segment-dot {
+      background: var(--blue);
+    }
+
+    .seg-ent .segment-dot {
+      background: var(--cyan);
+    }
+
+    /* ==================== PAGE 2 — ARCHITECTURE ==================== */
+    #p2 {
+      background: var(--navy);
+    }
+
+    #p2 .section-header {
+      padding: 44px 48px 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      position: relative;
+      z-index: 5;
+    }
+
+    .section-eyebrow {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-eyebrow::before {
+      content: '';
+      width: 20px;
+      height: 1px;
+      background: var(--cyan);
+    }
+
+    .section-h2 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      font-size: 12px;
+      color: var(--text2);
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    #p2 .arch-content {
+      padding: 36px 48px;
+      position: relative;
+      z-index: 5;
+    }
+
+    /* Product ladder */
+    .product-ladder {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      margin-bottom: 40px;
+    }
+
+    .ladder-arrow {
+      display: flex;
+      align-items: center;
+      color: var(--cyan);
+      font-size: 18px;
+      padding: 0 12px;
+      opacity: 0.6;
+    }
+
+    .ladder-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.3s;
+    }
+
+    .ladder-card.featured {
+      border-color: rgba(0, 91, 255, 0.4);
+      background: rgba(0, 91, 255, 0.08);
+    }
+
+    .ladder-card.top-tier {
+      border-color: rgba(25, 181, 255, 0.35);
+      background: rgba(25, 181, 255, 0.06);
+    }
+
+    .lc-segment {
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .lc-model {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .lc-code {
+      font-size: 9px;
+      font-weight: 500;
+      color: var(--gray);
+      font-family: 'JetBrains Mono', monospace;
+      margin-bottom: 12px;
+    }
+
+    .lc-desc {
+      font-size: 10px;
+      color: var(--text2);
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
+    .lc-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .pill {
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 3px 8px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text2);
+    }
+
+    .pill-blue {
+      background: rgba(0, 91, 255, 0.15);
+      border-color: rgba(0, 91, 255, 0.3);
+      color: #7BA8FF;
+    }
+
+    .pill-cyan {
+      background: rgba(25, 181, 255, 0.1);
+      border-color: rgba(25, 181, 255, 0.25);
+      color: var(--cyan);
+    }
+
+    /* Comparison matrix */
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10px;
+    }
+
+    .matrix-table th {
+      padding: 10px 14px;
+      text-align: left;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gray);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .matrix-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      color: var(--text2);
+      font-weight: 500;
+      vertical-align: middle;
+    }
+
+    .matrix-table tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .matrix-table .col-model {
+      font-weight: 800;
+      color: var(--white);
+      font-size: 11px;
+    }
+
+    .matrix-table .col-segment {}
+
+    .check {
+      color: #4CAF8B;
+      font-size: 13px;
+    }
+
+    .dash {
+      color: var(--gray);
+      opacity: 0.4;
+      font-size: 13px;
+    }
+
+    /* ==================== PAGE 3 — Z-100AX HERO ==================== */
+    #p3 {
+      background: var(--deep);
+    }
+
+    .product-page-header {
+      padding: 36px 48px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      position: relative;
+      z-index: 5;
+    }
+
+    .product-segment-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(76, 175, 139, 0.12);
+      border: 1px solid rgba(76, 175, 139, 0.25);
+      color: #4CAF8B;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+
+    .product-segment-label.blue-label {
+      background: rgba(0, 91, 255, 0.12);
+      border-color: rgba(0, 91, 255, 0.3);
+      color: #7BA8FF;
+    }
+
+    .product-segment-label.cyan-label {
+      background: rgba(25, 181, 255, 0.1);
+      border-color: rgba(25, 181, 255, 0.25);
+      color: var(--cyan);
+    }
+
+    .product-h1 {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      max-width: 380px;
+      margin-bottom: 14px;
+    }
+
+    .product-desc {
+      font-size: 11px;
+      color: var(--text2);
+      line-height: 1.65;
+      max-width: 360px;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .product-hero-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      padding: 0 48px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .product-left {
+      padding-top: 20px;
+    }
+
+    .product-right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 0;
+      position: relative;
+    }
+
+    /* Badges system */
+    .badges-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(25, 181, 255, 0.2);
+      border-radius: 8px;
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.3px;
+      backdrop-filter: blur(4px);
+    }
+
+    .badge-icon {
+      width: 14px;
+      height: 14px;
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    /* Benefits list */
+    .benefits-list {
+      list-style: none;
+    }
+
+    .benefits-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--text2);
+      margin-bottom: 10px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .benefits-list li::before {
+      content: '✓';
+      color: #4CAF8B;
+      font-weight: 800;
+      font-size: 12px;
+      flex-shrink: 0;
+      margin-top: 0;
+    }
+
+    /* Use case chips */
+    .use-cases {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .use-case-chip {
+      font-size: 9px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 4px;
+      background: rgba(0, 91, 255, 0.1);
+      border: 1px solid rgba(0, 91, 255, 0.2);
+      color: #7BA8FF;
+    }
+
+    .bottom-callout {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 16px 48px;
+      background: linear-gradient(90deg, rgba(0, 91, 255, 0.15) 0%, rgba(25, 181, 255, 0.08) 100%);
+      border-top: 1px solid rgba(0, 91, 255, 0.2);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--cyan);
+      text-align: center;
+      letter-spacing: 0.3px;
+      z-index: 5;
+    }
+
+    /* Device render placeholders */
+    .device-render {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .device-glow-bg {
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, rgba(0, 91, 255, 0.3) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    /* ==================== PAGE 4 — Z-100AX TECH ==================== */
+    #p4 {
+      background: var(--surface);
+      color: var(--navy);
+    }
+
+    .tech-page-header {
+      padding: 32px 48px 24px;
+      border-bottom: 2px solid rgba(14, 27, 58, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .tech-page-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .tech-page-code {
+      font-size: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--gray);
+      font-weight: 500;
+      background: rgba(14, 27, 58, 0.06);
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    .tech-content {
+      padding: 24px 48px;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .spec-card {
+      background: white;
+      border-radius: 10px;
+      padding: 16px 18px;
+      border: 1px solid rgba(14, 27, 58, 0.08);
+      box-shadow: 0 2px 12px rgba(14, 27, 58, 0.05);
+    }
+
+    .spec-card-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .spec-card-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+    }
+
+    .icon-blue {
+      background: rgba(0, 91, 255, 0.1);
+      color: var(--blue);
+    }
+
+    .icon-cyan {
+      background: rgba(25, 181, 255, 0.1);
+      color: #0891B2;
+    }
+
+    .icon-green {
+      background: rgba(76, 175, 139, 0.1);
+      color: #2E7D5E;
+    }
+
+    .icon-orange {
+      background: rgba(255, 153, 0, 0.1);
+      color: #B45309;
+    }
+
+    .spec-card-title {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(14, 27, 58, 0.05);
+      gap: 8px;
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+    }
+
+    .spec-key {
+      font-size: 9.5px;
+      color: var(--gray);
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    .spec-val {
+      font-size: 9.5px;
+      color: var(--navy);
+      font-weight: 700;
+      text-align: right;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+    }
+
+    /* Network diagram */
+    .net-diagram {
+      background: white;
+      border-radius: 10px;
+      padding: 16px 18px;
+      border: 1px solid rgba(14, 27, 58, 0.08);
+      box-shadow: 0 2px 12px rgba(14, 27, 58, 0.05);
+    }
+
+    .net-diagram-title {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .diagram-flow {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 4px;
+    }
+
+    .diag-node {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .diag-node-box {
+      width: 60px;
+      height: 44px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .diag-node-label {
+      font-size: 8px;
+      font-weight: 600;
+      color: var(--gray);
+      text-align: center;
+      max-width: 70px;
+      line-height: 1.3;
+    }
+
+    .diag-arrow {
+      color: var(--blue);
+      font-size: 16px;
+      opacity: 0.5;
+    }
+
+    .node-isp {
+      background: rgba(14, 27, 58, 0.06);
+      border: 1px solid rgba(14, 27, 58, 0.12);
+    }
+
+    .node-router {
+      background: rgba(0, 91, 255, 0.08);
+      border: 1px solid rgba(0, 91, 255, 0.2);
+    }
+
+    .node-device {
+      background: rgba(76, 175, 139, 0.08);
+      border: 1px solid rgba(76, 175, 139, 0.2);
+    }
+
+    .node-vpn {
+      background: rgba(255, 153, 0, 0.08);
+      border: 1px solid rgba(255, 153, 0, 0.2);
+    }
+
+    .page-num-badge {
+      position: absolute;
+      bottom: 20px;
+      right: 48px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--gray);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .page-header-bar {
+      padding: 16px 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 5;
+    }
+
+    .page-header-bar-light {
+      padding: 16px 48px;
+      border-bottom: 1px solid rgba(14, 27, 58, 0.07);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .phb-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .phb-logo-icon {
+      width: 22px;
+      height: 22px;
+      background: linear-gradient(135deg, #005BFF, #19B5FF);
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      color: white;
+    }
+
+    .phb-logo-text {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: var(--white);
+    }
+
+    .phb-logo-text-dark {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: var(--navy);
+    }
+
+    .phb-model {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      color: var(--cyan);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .phb-model-dark {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      color: var(--blue);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Functions list for tech pages */
+    .funcs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 14px;
+    }
+
+    .func-card {
+      background: white;
+      border-radius: 10px;
+      padding: 14px 16px;
+      border: 1px solid rgba(14, 27, 58, 0.08);
+    }
+
+    .func-card-title {
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .func-tag {
+      display: inline-block;
+      font-size: 8px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 3px;
+      margin: 2px 2px 2px 0;
+      background: rgba(14, 27, 58, 0.06);
+      color: var(--navy);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* ==================== PAGE 5 — AX300 HERO ==================== */
+    #p5 {
+      background: var(--deep);
+    }
+
+    /* ==================== PAGE 6 — AX300 TECH ==================== */
+    #p6 {
+      background: var(--surface);
+      color: var(--navy);
+    }
+
+    .lte-diagram {
+      background: var(--navy);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+
+    .lte-flow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .lte-node {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .lte-node-box {
+      width: 72px;
+      height: 52px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .lte-node-label {
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--text2);
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+
+    .lte-node-sub {
+      font-size: 7px;
+      color: var(--gray);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .lte-arrow {
+      color: rgba(255, 255, 255, 0.2);
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .lte-arrow-active {
+      color: var(--cyan);
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .n-internet {
+      background: rgba(0, 91, 255, 0.15);
+      border: 1.5px solid rgba(0, 91, 255, 0.3);
+    }
+
+    .n-router {
+      background: rgba(25, 181, 255, 0.1);
+      border: 1.5px solid rgba(25, 181, 255, 0.3);
+    }
+
+    .n-lte {
+      background: rgba(255, 153, 0, 0.1);
+      border: 1.5px dashed rgba(255, 153, 0, 0.4);
+    }
+
+    .n-office {
+      background: rgba(76, 175, 139, 0.1);
+      border: 1.5px solid rgba(76, 175, 139, 0.3);
+    }
+
+    .n-vpn {
+      background: rgba(147, 51, 234, 0.1);
+      border: 1.5px solid rgba(147, 51, 234, 0.3);
+    }
+
+    .failover-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 153, 0, 0.12);
+      border: 1px solid rgba(255, 153, 0, 0.25);
+      color: #F59E0B;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin: 8px auto 0;
+      display: block;
+      width: fit-content;
+      margin: 8px auto 0;
+    }
+
+    /* ==================== PAGE 7 — AX310 HERO ==================== */
+    #p7 {
+      background: var(--deep);
+    }
+
+    /* ==================== PAGE 8 — AX310 TECH ==================== */
+    #p8 {
+      background: var(--surface);
+      color: var(--navy);
+    }
+
+    /* Deployment scenarios */
+    .deploy-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .deploy-card {
+      background: white;
+      border-radius: 10px;
+      padding: 14px 12px;
+      border: 1px solid rgba(14, 27, 58, 0.08);
+      text-align: center;
+    }
+
+    .deploy-icon {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .deploy-name {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .deploy-desc {
+      font-size: 8.5px;
+      color: var(--gray);
+      line-height: 1.4;
+    }
+
+    /* ==================== PAGE 9 — COMPARISON ==================== */
+    #p9 {
+      background: var(--navy);
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .compare-table th {
+      padding: 14px 16px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gray);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: left;
+    }
+
+    .compare-table th.product-col {
+      text-align: center;
+    }
+
+    .compare-table td {
+      padding: 12px 16px;
+      font-size: 10px;
+      color: var(--text2);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      font-weight: 500;
+    }
+
+    .compare-table td.feature-col {
+      color: var(--gray);
+      font-weight: 500;
+      font-size: 9.5px;
+    }
+
+    .compare-table td.product-col {
+      text-align: center;
+    }
+
+    .compare-table tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .col-z100 {
+      background: rgba(76, 175, 139, 0.04);
+    }
+
+    .col-ax300 {
+      background: rgba(0, 91, 255, 0.04);
+    }
+
+    .col-ax310 {
+      background: rgba(25, 181, 255, 0.04);
+    }
+
+    .th-z100 {
+      color: #4CAF8B !important;
+    }
+
+    .th-ax300 {
+      color: #7BA8FF !important;
+    }
+
+    .th-ax310 {
+      color: var(--cyan) !important;
+    }
+
+    .model-header-cell {
+      text-align: center;
+      padding: 8px 16px 16px;
+    }
+
+    .model-header-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 3px;
+    }
+
+    .model-header-code {
+      font-size: 8px;
+      color: var(--gray);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Selector */
+    .selector-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .selector-card {
+      border-radius: 10px;
+      padding: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sel-green {
+      background: rgba(76, 175, 139, 0.1);
+      border: 1px solid rgba(76, 175, 139, 0.25);
+    }
+
+    .sel-blue {
+      background: rgba(0, 91, 255, 0.1);
+      border: 1px solid rgba(0, 91, 255, 0.25);
+    }
+
+    .sel-cyan {
+      background: rgba(25, 181, 255, 0.08);
+      border: 1px solid rgba(25, 181, 255, 0.2);
+    }
+
+    .selector-label {
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .selector-model {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .selector-for {
+      font-size: 9px;
+      color: var(--text2);
+      line-height: 1.5;
+    }
+
+    /* ==================== PAGE 10 — BRAND ==================== */
+    #p10 {
+      background: var(--deep);
+    }
+
+    .brand-hero {
+      padding: 60px 48px 40px;
+      position: relative;
+      z-index: 5;
+      text-align: center;
+    }
+
+    .brand-h1 {
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.2;
+      max-width: 480px;
+      margin: 20px auto 16px;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text2);
+      max-width: 380px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding: 0 48px;
+      position: relative;
+      z-index: 5;
+      margin-bottom: 36px;
+    }
+
+    .value-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 20px 16px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .value-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--blue), var(--cyan));
+    }
+
+    .value-icon {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .value-name {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .value-desc {
+      font-size: 9px;
+      color: var(--text2);
+      line-height: 1.5;
+    }
+
+    .contact-row {
+      padding: 0 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+      position: relative;
+      z-index: 5;
+      margin-bottom: 30px;
+    }
+
+    .contact-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .contact-label {
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .contact-value {
+      font-size: 10px;
+      color: var(--gray);
+      font-style: italic;
+    }
+
+    .qr-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr-placeholder {
+      width: 60px;
+      height: 60px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px dashed rgba(255, 255, 255, 0.15);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8px;
+      color: var(--gray);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .brand-footer {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 16px 48px;
+      background: rgba(0, 91, 255, 0.08);
+      border-top: 1px solid rgba(0, 91, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 5;
+    }
+
+    .bf-tagline {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, var(--blue), var(--cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .bf-copy {
+      font-size: 9px;
+      color: var(--gray);
+    }
+
+    /* Page number */
+    .pn {
+      position: absolute;
+      bottom: 18px;
+      right: 48px;
+      font-size: 9px;
+      color: var(--gray);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 500;
+      z-index: 20;
+    }
+
+    .pn-dark {
+      color: var(--gray);
+    }
+
+    .pn-light {
+      color: rgba(14, 27, 58, 0.3);
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: white;
+      }
+
+      .page {
+        margin: 0;
+        page-break-after: always;
+      }
+    }
+
+    @media screen {
+      body {
+        padding: 20px 0;
+        background: #111;
+      }
+    }
+
+    /* Divider line */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+      opacity: 0.2;
+      margin: 16px 0;
+    }
+
+    .divider-dark {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(14, 27, 58, 0.15), transparent);
+      margin: 14px 0;
+    }
+
+    /* SVG Routers */
+    svg {
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== PAGE 1 — COVER ========== -->
+  <div class="page page-dark" id="p1">
+    <div class="grid-overlay"></div>
+    <div class="glow-circle hero-glow1"></div>
+    <div class="glow-circle hero-glow2"></div>
+
+    <div class="top-bar">
+      <div class="logo-block">
+        <div class="logo-icon">Z✦</div>
+        <div class="logo-text">ZODIAC</div>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-tag">Сетевое оборудование</span>
+        <span class="top-tag">Wi-Fi 6 </span>
+        <span class="top-tag">Каталог 2026</span>
+      </div>
+    </div>
+
+    <div class="cover-main">
+      <div class="eyebrow">Enterprise Networking Solutions</div>
+      <h1>Современные решения<br><span>Wi-Fi 6</span> для бизнеса<br>и предприятий</h1>
+      <p class="subtitle">Надежная сетевая инфраструктура для дома, малого бизнеса и корпоративных сред. Три линейки
+        устройств — одна экосистема управления.</p>
+    </div>
+
+    <!-- Devices Visual Composition -->
+    <div
+      style="position:relative; z-index:5; padding: 16px 48px 80px; display:flex; align-items:flex-end; justify-content:space-between; gap:16px;">
+
+      <!-- Z-100AX -->
+      <div style="text-align:center; flex:1;">
+        <div
+          style="font-size:8px; letter-spacing:2px; color:#4CAF8B; font-weight:700; text-transform:uppercase; margin-bottom:6px;">
+          Дом / СМБ</div>
+        <div style="font-size:12px; font-weight:800; color:white; margin-bottom:12px;">Z-100AX</div>
+        <svg width="180" height="140" viewBox="0 0 180 140" class="router-svg">
+          <defs>
+            <radialGradient id="rg1" cx="50%" cy="60%" r="50%">
+              <stop offset="0%" stop-color="#1a3a6e" />
+              <stop offset="100%" stop-color="#0a1a35" />
+            </radialGradient>
+            <filter id="glow1">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Body -->
+          <rect x="30" y="85" width="120" height="30" rx="6" fill="#1a2a4a" stroke="rgba(0,91,255,0.4)"
+            stroke-width="1" />
+          <rect x="30" y="85" width="120" height="8" rx="6" fill="#FF4444" opacity="0.7" />
+          <!-- LED strip -->
+          <rect x="38" y="107" width="6" height="3" rx="1" fill="#19B5FF" opacity="0.9" />
+          <rect x="48" y="107" width="6" height="3" rx="1" fill="#4CAF8B" opacity="0.9" />
+          <rect x="58" y="107" width="6" height="3" rx="1" fill="#4CAF8B" opacity="0.9" />
+          <rect x="68" y="107" width="6" height="3" rx="1" fill="#4CAF8B" opacity="0.9" />
+          <!-- Ports -->
+          <rect x="100" y="104" width="8" height="8" rx="1" fill="#0E1B3A" stroke="#19B5FF" stroke-width="0.5" />
+          <rect x="112" y="104" width="8" height="8" rx="1" fill="#0E1B3A" stroke="#19B5FF" stroke-width="0.5" />
+          <rect x="124" y="104" width="8" height="8" rx="1" fill="#0E1B3A" stroke="#005BFF" stroke-width="0.5" />
+          <!-- Antennas -->
+          <line x1="55" y1="85" x2="40" y2="10" stroke="#2a3a5a" stroke-width="3" stroke-linecap="round" />
+          <line x1="65" y1="85" x2="52" y2="8" stroke="#2a3a5a" stroke-width="3" stroke-linecap="round" />
+          <line x1="115" y1="85" x2="128" y2="10" stroke="#2a3a5a" stroke-width="3" stroke-linecap="round" />
+          <line x1="125" y1="85" x2="140" y2="8" stroke="#2a3a5a" stroke-width="3" stroke-linecap="round" />
+          <!-- Antenna tips -->
+          <circle cx="40" cy="10" r="3" fill="#005BFF" opacity="0.8" filter="url(#glow1)" />
+          <circle cx="52" cy="8" r="3" fill="#005BFF" opacity="0.8" filter="url(#glow1)" />
+          <circle cx="128" cy="10" r="3" fill="#005BFF" opacity="0.8" filter="url(#glow1)" />
+          <circle cx="140" cy="8" r="3" fill="#005BFF" opacity="0.8" filter="url(#glow1)" />
+          <!-- Glow under device -->
+          <ellipse cx="90" cy="120" rx="65" ry="8" fill="#005BFF" opacity="0.12" />
+        </svg>
+      </div>
+
+      <!-- AX300 — center/larger -->
+      <div style="text-align:center; flex:1.2;">
+        <div
+          style="font-size:8px; letter-spacing:2px; color:#7BA8FF; font-weight:700; text-transform:uppercase; margin-bottom:6px;">
+          Бизнес</div>
+        <div style="font-size:14px; font-weight:800; color:white; margin-bottom:12px;">AX300</div>
+        <svg width="220" height="160" viewBox="0 0 220 160" class="router-svg">
+          <defs>
+            <filter id="glow2">
+              <feGaussianBlur stdDeviation="5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Main body -->
+          <rect x="25" y="95" width="170" height="35" rx="7" fill="#162035" stroke="rgba(0,91,255,0.5)"
+            stroke-width="1.5" />
+          <!-- Top accent strip -->
+          <rect x="25" y="95" width="170" height="5" rx="7" fill="rgba(0,91,255,0.6)" />
+          <!-- LEDs -->
+          <circle cx="40" cy="112" r="3" fill="#19B5FF" opacity="0.9" />
+          <circle cx="52" cy="112" r="3" fill="#4CAF8B" opacity="0.9" />
+          <circle cx="64" cy="112" r="3" fill="#4CAF8B" opacity="0.9" />
+          <circle cx="76" cy="112" r="3" fill="#F59E0B" opacity="0.9" />
+          <!-- SIM slot -->
+          <rect x="90" y="107" width="20" height="11" rx="2" fill="#0E1B3A" stroke="rgba(245,158,11,0.4)"
+            stroke-width="1" />
+          <text x="100" y="116" fill="#F59E0B" font-size="6" text-anchor="middle" font-family="JetBrains Mono"
+            font-weight="700">SIM</text>
+          <!-- Ports -->
+          <rect x="130" y="106" width="10" height="8" rx="1" fill="#0a1525" stroke="#19B5FF" stroke-width="0.7" />
+          <rect x="144" y="106" width="10" height="8" rx="1" fill="#0a1525" stroke="#19B5FF" stroke-width="0.7" />
+          <rect x="158" y="106" width="10" height="8" rx="1" fill="#0a1525" stroke="#005BFF" stroke-width="0.7" />
+          <!-- Antennas - 6 of them -->
+          <line x1="48" y1="95" x2="30" y2="12" stroke="#1e2e48" stroke-width="3.5" stroke-linecap="round" />
+          <line x1="60" y1="95" x2="45" y2="10" stroke="#1e2e48" stroke-width="3.5" stroke-linecap="round" />
+          <line x1="72" y1="95" x2="62" y2="8" stroke="#1e2e48" stroke-width="3.5" stroke-linecap="round" />
+          <line x1="148" y1="95" x2="158" y2="8" stroke="#1e2e48" stroke-width="3.5" stroke-linecap="round" />
+          <line x1="160" y1="95" x2="175" y2="10" stroke="#1e2e48" stroke-width="3.5" stroke-linecap="round" />
+          <line x1="172" y1="95" x2="190" y2="12" stroke="#1e2e48" stroke-width="3.5" stroke-linecap="round" />
+          <!-- Antenna tips -->
+          <circle cx="30" cy="12" r="4" fill="#005BFF" opacity="0.9" filter="url(#glow2)" />
+          <circle cx="45" cy="10" r="4" fill="#005BFF" opacity="0.9" filter="url(#glow2)" />
+          <circle cx="62" cy="8" r="4" fill="#19B5FF" opacity="0.9" filter="url(#glow2)" />
+          <circle cx="158" cy="8" r="4" fill="#19B5FF" opacity="0.9" filter="url(#glow2)" />
+          <circle cx="175" cy="10" r="4" fill="#005BFF" opacity="0.9" filter="url(#glow2)" />
+          <circle cx="190" cy="12" r="4" fill="#005BFF" opacity="0.9" filter="url(#glow2)" />
+          <!-- LTE badge -->
+          <rect x="88" y="76" width="44" height="14" rx="3" fill="rgba(245,158,11,0.15)" stroke="rgba(245,158,11,0.4)"
+            stroke-width="1" />
+          <text x="110" y="86" fill="#F59E0B" font-size="8" text-anchor="middle" font-family="JetBrains Mono"
+            font-weight="700">LTE Cat6</text>
+          <!-- Glow -->
+          <ellipse cx="110" cy="135" rx="85" ry="10" fill="#005BFF" opacity="0.15" />
+        </svg>
+      </div>
+
+      <!-- AX310 Access Point -->
+      <div style="text-align:center; flex:1;">
+        <div
+          style="font-size:8px; letter-spacing:2px; color:#19B5FF; font-weight:700; text-transform:uppercase; margin-bottom:6px;">
+          Корпоратив</div>
+        <div style="font-size:12px; font-weight:800; color:white; margin-bottom:12px;">AX310</div>
+        <svg width="160" height="140" viewBox="0 0 160 140" class="router-svg-accent">
+          <defs>
+            <radialGradient id="apgrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#1a3560" />
+              <stop offset="100%" stop-color="#0e1b3a" />
+            </radialGradient>
+            <filter id="glow3">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Mount plate -->
+          <circle cx="80" cy="72" r="58" fill="#141d2e" stroke="rgba(25,181,255,0.25)" stroke-width="1.5" />
+          <!-- Inner circle -->
+          <circle cx="80" cy="72" r="46" fill="#0f1927" stroke="rgba(25,181,255,0.15)" stroke-width="1" />
+          <!-- Signal rings -->
+          <circle cx="80" cy="72" r="36" fill="none" stroke="rgba(25,181,255,0.08)" stroke-width="1"
+            stroke-dasharray="4 4" />
+          <circle cx="80" cy="72" r="26" fill="none" stroke="rgba(25,181,255,0.08)" stroke-width="1"
+            stroke-dasharray="3 3" />
+          <!-- Center -->
+          <circle cx="80" cy="72" r="14" fill="rgba(25,181,255,0.1)" stroke="rgba(25,181,255,0.3)" stroke-width="1.5" />
+          <!-- LED ring -->
+          <circle cx="80" cy="72" r="7" fill="#19B5FF" opacity="0.8" filter="url(#glow3)" />
+          <circle cx="80" cy="72" r="4" fill="white" opacity="0.6" />
+          <!-- Mounting points -->
+          <circle cx="80" cy="20" r="4" fill="#1a2a40" stroke="rgba(25,181,255,0.2)" stroke-width="1" />
+          <circle cx="39" cy="44" r="4" fill="#1a2a40" stroke="rgba(25,181,255,0.2)" stroke-width="1" />
+          <circle cx="121" cy="44" r="4" fill="#1a2a40" stroke="rgba(25,181,255,0.2)" stroke-width="1" />
+          <!-- PoE badge -->
+          <rect x="58" y="108" width="44" height="14" rx="3" fill="rgba(25,181,255,0.1)" stroke="rgba(25,181,255,0.3)"
+            stroke-width="1" />
+          <text x="80" y="118" fill="#19B5FF" font-size="8" text-anchor="middle" font-family="JetBrains Mono"
+            font-weight="700">PoE 802.3af</text>
+          <!-- Glow under -->
+          <ellipse cx="80" cy="132" rx="55" ry="7" fill="#19B5FF" opacity="0.12" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- Segments bar -->
+    <div class="segments-bar">
+      <div class="segment-item seg-home">
+        <div class="segment-dot"></div>
+        <div class="segment-title">Дом и СМБ</div>
+        <div class="segment-model">Z-100AX · 7621R03</div>
+      </div>
+      <div class="segment-item seg-biz">
+        <div class="segment-dot"></div>
+        <div class="segment-title">Бизнес связь</div>
+        <div class="segment-model">AX300 · 7981R120</div>
+      </div>
+      <div class="segment-item seg-ent">
+        <div class="segment-dot"></div>
+        <div class="segment-title">Корпоративный Wi-Fi</div>
+        <div class="segment-model">AX310 · 7981A05</div>
+      </div>
+    </div>
+    <span class="pn pn-dark">01 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 2 — ARCHITECTURE ========== -->
+  <div class="page page-navy" id="p2">
+    <div class="grid-overlay"></div>
+
+    <div class="page-header-bar">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text">ZODIAC</span>
+      </div>
+      <span class="phb-model">Архитектура решений</span>
+    </div>
+
+    <div class="section-header" style="padding: 28px 48px 24px; border-bottom: 1px solid rgba(255,255,255,0.07);">
+      <div class="section-eyebrow">Выбор решения</div>
+      <div class="section-h2">Правильное устройство для каждой задачи</div>
+      <div class="section-sub">Экосистема Wi-Fi 6 для различных сценариев развертывания</div>
+    </div>
+
+    <div style="padding: 24px 48px 16px; position:relative; z-index:5;">
+      <!-- Ladder -->
+      <div class="product-ladder">
+        <div class="ladder-card">
+          <div class="lc-segment" style="color:#4CAF8B;">Дом / СМБ</div>
+          <div class="lc-model">Z-100AX</div>
+          <div class="lc-code">7621R03</div>
+          <div class="lc-desc">Высокоскоростной Wi-Fi 6 роутер для дома и малого офиса. Поддержка VPN и USB-модемов.
+          </div>
+          <div class="lc-pills">
+            <span class="pill">Wi-Fi 6</span>
+            <span class="pill">AX3000</span>
+            <span class="pill">VPN</span>
+            <span class="pill">USB 3.0</span>
+            <span class="pill">WPA3</span>
+          </div>
+        </div>
+
+        <div class="ladder-arrow">→</div>
+
+        <div class="ladder-card featured">
+          <div class="lc-segment" style="color:#7BA8FF;">Бизнес</div>
+          <div class="lc-model">AX300</div>
+          <div class="lc-code">7981R120</div>
+          <div class="lc-desc">Бизнес-роутер со встроенным LTE Cat6 резервированием. Постоянное подключение для офисов и
+            ритейла.</div>
+          <div class="lc-pills">
+            <span class="pill pill-blue">LTE Cat6</span>
+            <span class="pill pill-blue">SIM-карта</span>
+            <span class="pill">VPN</span>
+            <span class="pill">Failover</span>
+            <span class="pill">WPA3</span>
+          </div>
+        </div>
+
+        <div class="ladder-arrow">→</div>
+
+        <div class="ladder-card top-tier">
+          <div class="lc-segment" style="color:#19B5FF;">Enterprise</div>
+          <div class="lc-model">AX310</div>
+          <div class="lc-code">7981A05</div>
+          <div class="lc-desc">Корпоративная точка доступа для высокой плотности. PoE, централизованное управление,
+            гостевой портал.</div>
+          <div class="lc-pills">
+            <span class="pill pill-cyan">PoE 802.3af</span>
+            <span class="pill pill-cyan">Контроллер</span>
+            <span class="pill">Wi-Fi 6</span>
+            <span class="pill">AX3000</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Matrix -->
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th style="width:140px;">Характеристика</th>
+            <th style="color:#4CAF8B;">Z-100AX</th>
+            <th style="color:#7BA8FF;">AX300</th>
+            <th style="color:#19B5FF;">AX310</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Стандарт Wi-Fi</td>
+            <td>Wi-Fi 6 (802.11ax)</td>
+            <td>Wi-Fi 6 (802.11ax)</td>
+            <td>Wi-Fi 6 (802.11ax)</td>
+          </tr>
+          <tr>
+            <td>Скорость (макс.)</td>
+            <td>3000 Мбит/с</td>
+            <td>3000 Мбит/с</td>
+            <td>3000 Мбит/с</td>
+          </tr>
+          <tr>
+            <td>VPN-клиент</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>LTE / 4G резерв</td>
+            <td><span class="dash">—</span></td>
+            <td><span class="check">✓</span> Cat6</td>
+            <td><span class="dash">—</span></td>
+          </tr>
+          <tr>
+            <td>SIM-карта</td>
+            <td><span class="dash">—</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="dash">—</span></td>
+          </tr>
+          <tr>
+            <td>PoE питание</td>
+            <td><span class="dash">—</span></td>
+            <td><span class="dash">—</span></td>
+            <td><span class="check">✓</span> 802.3af/at</td>
+          </tr>
+          <tr>
+            <td>Контроллер Wi-Fi</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Captive Portal</td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+            <td><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>USB-модем</td>
+            <td><span class="check">✓</span> 3G/4G</td>
+            <td><span class="dash">—</span></td>
+            <td><span class="dash">—</span></td>
+          </tr>
+          <tr>
+            <td>Сфера применения</td>
+            <td style="color:#4CAF8B; font-weight:700;">Дом / CMБ</td>
+            <td style="color:#7BA8FF; font-weight:700;">Офис / Ритейл</td>
+            <td style="color:#19B5FF; font-weight:700;">HoReCa / Enterprise</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <span class="pn pn-dark">02 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 3 — Z-100AX HERO ========== -->
+  <div class="page page-dark" id="p3">
+    <div class="grid-overlay"></div>
+    <div class="glow-circle"
+      style="width:500px;height:500px;background:radial-gradient(circle,rgba(76,175,139,0.15) 0%,transparent 70%);top:-100px;right:-100px;">
+    </div>
+
+    <div class="page-header-bar">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text">ZODIAC</span>
+      </div>
+      <span class="phb-model" style="color:#4CAF8B;">Z-100AX · 7621R03</span>
+    </div>
+
+    <div style="padding: 28px 48px 0; position:relative; z-index:5;">
+      <div class="product-segment-label">● Дом / СМБ Роутер</div>
+      <div class="product-h1">Высокоскоростной Wi-Fi <br>для дома и малого бизнеса</div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start;">
+        <div>
+          <p class="product-desc">Z-100AX — двухдиапазонный Wi-Fi 6 роутер для стабильного и быстрого подключения в
+            домах, умных пространствах и малых офисах. Скорость до 3000 Мбит/с, OFDMA и MU-MIMO обеспечивают надежную
+            работу со множеством устройств.</p>
+
+          <div class="badges-grid">
+            <div class="badge">
+              <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M1 6c0 0 4-4 11-4s11 4 11 4M5 10c0 0 3-3 7-3s7 3 7 3M9 14s1.5-1.5 3-1.5 3 1.5 3 1.5M12 18v.01" />
+              </svg>
+              Wi-Fi 6
+            </div>
+            <div class="badge">⚡ AX3000</div>
+            <div class="badge">🔒 VPN</div>
+            <div class="badge">🔌 USB 3.0</div>
+            <div class="badge">📡 Gigabit</div>
+            <div class="badge">🛡 WPA3</div>
+          </div>
+
+          <ul class="benefits-list">
+            <li>Скорость до 3000 Мбит/с (574 + 2402)</li>
+            <li>Стабильная работа с большим числом устройств</li>
+            <li>Безопасные VPN-соединения (IPSec, WireGuard, L2TP)</li>
+            <li>Поддержка 3G/4G USB-модемов</li>
+            <li>Мощный двухъядерный процессор 1.3 ГГц</li>
+            <li>512 МБ ОЗУ — высокая производительность</li>
+          </ul>
+
+          <div class="use-cases">
+            <span class="use-case-chip">Умный дом</span>
+            <span class="use-case-chip">Малый офис</span>
+            <span class="use-case-chip">СМБ</span>
+            <span class="use-case-chip">Домашняя сеть</span>
+          </div>
+        </div>
+
+        <div style="display:flex; align-items:center; justify-content:center; position:relative;">
+          <div
+            style="position:absolute; width:280px; height:280px; background:radial-gradient(circle,rgba(0,91,255,0.2) 0%,transparent 70%); border-radius:50%;">
+          </div>
+          <svg width="260" height="240" viewBox="0 0 260 240">
+            <defs>
+              <filter id="glow_p3">
+                <feGaussianBlur stdDeviation="6" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Body large -->
+            <rect x="40" y="155" width="180" height="46" rx="8" fill="#1a2a4a" stroke="rgba(0,91,255,0.5)"
+              stroke-width="1.5" />
+            <rect x="40" y="155" width="180" height="10" rx="8" fill="#FF3333" opacity="0.7" />
+            <rect x="40" y="155" width="180" height="4" rx="8" fill="#FF6666" opacity="0.5" />
+            <!-- LED row -->
+            <rect x="55" y="178" width="8" height="4" rx="2" fill="#19B5FF" opacity="0.9" />
+            <rect x="68" y="178" width="8" height="4" rx="2" fill="#4CAF8B" />
+            <rect x="81" y="178" width="8" height="4" rx="2" fill="#4CAF8B" />
+            <rect x="94" y="178" width="8" height="4" rx="2" fill="#4CAF8B" />
+            <rect x="107" y="178" width="8" height="4" rx="2" fill="#4CAF8B" />
+            <!-- USB port -->
+            <rect x="155" y="173" width="14" height="10" rx="2" fill="#0E1B3A" stroke="rgba(25,181,255,0.5)"
+              stroke-width="1" />
+            <!-- Ports -->
+            <rect x="174" y="172" width="10" height="10" rx="1" fill="#0a1525" stroke="#19B5FF" stroke-width="0.8" />
+            <rect x="188" y="172" width="10" height="10" rx="1" fill="#0a1525" stroke="#19B5FF" stroke-width="0.8" />
+            <!-- Antennas -->
+            <line x1="75" y1="155" x2="52" y2="25" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="90" y1="155" x2="72" y2="20" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="170" y1="155" x2="188" y2="20" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="185" y1="155" x2="208" y2="25" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <!-- Tips with glow -->
+            <circle cx="52" cy="25" r="6" fill="#005BFF" opacity="0.9" filter="url(#glow_p3)" />
+            <circle cx="72" cy="20" r="6" fill="#005BFF" opacity="0.9" filter="url(#glow_p3)" />
+            <circle cx="188" cy="20" r="6" fill="#19B5FF" opacity="0.9" filter="url(#glow_p3)" />
+            <circle cx="208" cy="25" r="6" fill="#19B5FF" opacity="0.9" filter="url(#glow_p3)" />
+            <!-- Shadow -->
+            <ellipse cx="130" cy="210" rx="95" ry="12" fill="#005BFF" opacity="0.12" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-callout">Надежный Wi-Fi для современного пространства — офиса и умного дома</div>
+    <span class="pn pn-dark">03 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 4 — Z-100AX TECH ========== -->
+  <div class="page page-light" id="p4">
+    <div class="page-header-bar-light">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text-dark">ZODIAC</span>
+      </div>
+      <span class="phb-model-dark">Z-100AX · Технические характеристики</span>
+    </div>
+
+    <div class="tech-content">
+      <div class="specs-grid">
+        <!-- Hardware -->
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-blue">⚙️</div>
+            <div class="spec-card-title">Аппаратная платформа</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Процессор</span><span
+              class="spec-val">MT7981BA+7976CN+7531AE</span></div>
+          <div class="spec-row"><span class="spec-key">Частота</span><span class="spec-val">1.3 GHz Dual-Core</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">ОЗУ (DDR)</span><span class="spec-val">512 МБ</span></div>
+          <div class="spec-row"><span class="spec-key">Flash (NOR)</span><span class="spec-val">32 МБ</span></div>
+          <div class="spec-row"><span class="spec-key">USB</span><span class="spec-val">USB 3.0 (3G/4G модемы)</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">Питание</span><span class="spec-val">DC 12V</span></div>
+        </div>
+
+        <!-- Wireless -->
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-cyan">📡</div>
+            <div class="spec-card-title">Беспроводная сеть</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Стандарт</span><span class="spec-val">IEEE
+              802.11b/g/n/a/ac/ax</span></div>
+          <div class="spec-row"><span class="spec-key">Диапазоны</span><span class="spec-val">2.4 ГГц + 5.8 ГГц</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">2.4 ГГц</span><span class="spec-val">574 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">5 ГГц</span><span class="spec-val">2402 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">Антенны</span><span class="spec-val">4×5 дБи (внешние)</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">MU-MIMO</span><span class="spec-val">2×2 на каждый
+              диапазон</span></div>
+        </div>
+
+        <!-- Security -->
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-green">🔒</div>
+            <div class="spec-card-title">Безопасность и VPN</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Шифрование Wi-Fi</span><span
+              class="spec-val">WPA/WPA2/WPA3-SAE</span></div>
+          <div class="spec-row"><span class="spec-key">Межсетевой экран</span><span class="spec-val">SPI +
+              DoS-защита</span></div>
+          <div class="spec-row"><span class="spec-key">VPN-клиент</span><span class="spec-val">PPTP / L2TP /
+              IPSec</span></div>
+          <div class="spec-row"><span class="spec-key">WireGuard</span><span class="spec-val">✓</span></div>
+          <div class="spec-row"><span class="spec-key">SSTP</span><span class="spec-val">Клиент и Сервер</span></div>
+          <div class="spec-row"><span class="spec-key">DNS-фильтр</span><span class="spec-val">Яндекс.DNS</span></div>
+        </div>
+
+        <!-- Network -->
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-orange">🌐</div>
+            <div class="spec-card-title">Сетевые функции</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">WAN-порт</span><span class="spec-val">1× Gigabit Ethernet</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">LAN-порты</span><span class="spec-val">4× Gigabit Ethernet</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">WAN-протоколы</span><span class="spec-val">PPPoE / DHCP /
+              L2TP</span></div>
+          <div class="spec-row"><span class="spec-key">VLAN</span><span class="spec-val">IEEE 802.1Q</span></div>
+          <div class="spec-row"><span class="spec-key">NAT / IGMP</span><span class="spec-val">✓</span></div>
+          <div class="spec-row"><span class="spec-key">DHCP</span><span class="spec-val">Клиент / Сервер</span></div>
+        </div>
+      </div>
+
+      <!-- Management & Protocols row -->
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px;">
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-blue">🖥</div>
+            <div class="spec-card-title">Управление</div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:4px;">
+            <span class="func-tag">Веб-интерфейс</span>
+            <span class="func-tag">CLI / SSH</span>
+            <span class="func-tag">Telnet</span>
+            <span class="func-tag">Автообновление</span>
+            <span class="func-tag">Резервирование</span>
+            <span class="func-tag">Контроллер Wi-Fi</span>
+            <span class="func-tag">Captive Portal</span>
+            <span class="func-tag">Статистика трафика</span>
+            <span class="func-tag">QoS по клиентам</span>
+          </div>
+        </div>
+
+        <!-- Network diagram -->
+        <div class="net-diagram" style="background:var(--navy);">
+          <div class="net-diagram-title" style="color:white;">
+            <span style="color:var(--cyan)">◈</span> Типовая топология
+          </div>
+          <div class="diagram-flow">
+            <div class="diag-node">
+              <div class="diag-node-box node-isp"
+                style="background:rgba(255,255,255,0.06); border-color:rgba(255,255,255,0.12);">
+                <span style="color:white;">🌐</span>
+              </div>
+              <div class="diag-node-label" style="color:#7A8599;">Провайдер</div>
+            </div>
+            <div class="diag-arrow" style="color:#19B5FF;">→</div>
+            <div class="diag-node">
+              <div class="diag-node-box node-router">
+                <span>📦</span>
+              </div>
+              <div class="diag-node-label" style="color:white;">Z-100AX</div>
+            </div>
+            <div class="diag-arrow" style="color:#19B5FF;">→</div>
+            <div class="diag-node" style="display:flex; flex-direction:column; gap:4px;">
+              <div class="diag-node-box node-device" style="height:30px; width:50px; font-size:9px;">📱💻</div>
+              <div class="diag-node-box node-vpn" style="height:24px; width:50px; font-size:8px;">VPN 🔒</div>
+            </div>
+            <div class="diag-arrow" style="color:#4CAF8B;">→</div>
+            <div class="diag-node">
+              <div class="diag-node-box"
+                style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);font-size:9px;width:55px;">
+                🌍 USB</div>
+              <div class="diag-node-label" style="color:#7A8599;">Резерв 3G/4G</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- USB Applications -->
+      <div class="spec-card" style="padding:12px 18px;">
+        <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
+          <div class="spec-card-icon icon-orange" style="width:22px;height:22px;font-size:11px;">🔌</div>
+          <span class="spec-card-title">USB-приложения</span>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:4px;">
+          <span class="func-tag">3G/4G модемы</span>
+          <span class="func-tag">RAS</span>
+          <span class="func-tag">NDIS</span>
+          <span class="func-tag">CDC-Ethernet</span>
+          <span class="func-tag">QMI</span>
+        </div>
+      </div>
+    </div>
+
+    <span class="pn pn-light">04 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 5 — AX300 HERO ========== -->
+  <div class="page page-dark" id="p5">
+    <div class="grid-overlay"></div>
+    <div class="glow-circle"
+      style="width:500px;height:500px;background:radial-gradient(circle,rgba(0,91,255,0.2) 0%,transparent 70%);top:-80px;left:-80px;">
+    </div>
+    <div class="glow-circle"
+      style="width:300px;height:300px;background:radial-gradient(circle,rgba(245,158,11,0.1) 0%,transparent 70%);bottom:100px;right:0;">
+    </div>
+
+    <div class="page-header-bar">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text">ZODIAC</span>
+      </div>
+      <span class="phb-model" style="color:#7BA8FF;">AX300 · 7981R120</span>
+    </div>
+
+    <div style="padding: 28px 48px 0; position:relative; z-index:5;">
+      <div class="product-segment-label blue-label">● Бизнес-роутер с LTE</div>
+      <div class="product-h1">Надежное бизнес-подключение<br>с резервированием через LTE</div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start;">
+        <div>
+          <p class="product-desc">AX300 — роутер бизнес-класса с резервированием интернет-соединения через встроенный
+            LTE Cat6. Офисы, ритейл и удаленные объекты работают без перебоев даже при отказе основного канала.</p>
+
+          <div class="badges-grid">
+            <div class="badge" style="border-color:rgba(245,158,11,0.3); color:#F59E0B;">📶 LTE Cat6</div>
+            <div class="badge" style="border-color:rgba(245,158,11,0.25); color:#F59E0B;">💳 SIM-карта</div>
+            <div class="badge">🔒 VPN</div>
+            <div class="badge">
+              <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 6c0 0 4-4 11-4s11 4 11 4" />
+              </svg>
+              Wi-Fi 6
+            </div>
+            <div class="badge">⚡ AX3000</div>
+            <div class="badge">📡 Gigabit</div>
+            <div class="badge">🔄 Failover</div>
+            <div class="badge">🛡 WPA3</div>
+          </div>
+
+          <ul class="benefits-list">
+            <li>Автоматическое переключение на LTE при отказе провайдера</li>
+            <li>LTE Cat6: до 300 Мбит/с загрузка</li>
+            <li>Поддержка SIM-карт стандарта 25×15 мм</li>
+            <li>Безопасные VPN-туннели для удаленных офисов</li>
+            <li>5 портов Gigabit Ethernet для всех устройств</li>
+            <li>Ширина канала до 160 МГц — максимальная скорость</li>
+          </ul>
+
+          <div class="use-cases">
+            <span class="use-case-chip">Офис</span>
+            <span class="use-case-chip">Ритейл</span>
+            <span class="use-case-chip">Удаленные объекты</span>
+            <span class="use-case-chip">Резерв интернета</span>
+          </div>
+        </div>
+
+        <div style="display:flex; align-items:center; justify-content:center; position:relative;">
+          <div
+            style="position:absolute; width:280px; height:280px; background:radial-gradient(circle,rgba(0,91,255,0.25) 0%,transparent 70%); border-radius:50%;">
+          </div>
+          <svg width="280" height="230" viewBox="0 0 280 230">
+            <defs>
+              <filter id="glow_p5">
+                <feGaussianBlur stdDeviation="7" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Body -->
+            <rect x="30" y="155" width="220" height="44" rx="9" fill="#162035" stroke="rgba(0,91,255,0.55)"
+              stroke-width="2" />
+            <rect x="30" y="155" width="220" height="6" rx="9" fill="rgba(0,91,255,0.7)" />
+            <!-- LEDs -->
+            <circle cx="50" cy="175" r="3.5" fill="#19B5FF" opacity="0.9" />
+            <circle cx="63" cy="175" r="3.5" fill="#4CAF8B" />
+            <circle cx="76" cy="175" r="3.5" fill="#4CAF8B" />
+            <circle cx="89" cy="175" r="3.5" fill="#F59E0B" />
+            <!-- SIM badge -->
+            <rect x="112" y="168" width="28" height="15" rx="3" fill="rgba(245,158,11,0.15)"
+              stroke="rgba(245,158,11,0.4)" stroke-width="1" />
+            <text x="126" y="179" fill="#F59E0B" font-size="7.5" text-anchor="middle" font-family="JetBrains Mono"
+              font-weight="700">SIM</text>
+            <!-- Ports -->
+            <rect x="162" y="167" width="12" height="10" rx="1.5" fill="#0a1525" stroke="#19B5FF" stroke-width="0.8" />
+            <rect x="178" y="167" width="12" height="10" rx="1.5" fill="#0a1525" stroke="#19B5FF" stroke-width="0.8" />
+            <rect x="194" y="167" width="12" height="10" rx="1.5" fill="#0a1525" stroke="#19B5FF" stroke-width="0.8" />
+            <rect x="210" y="167" width="12" height="10" rx="1.5" fill="#0a1525" stroke="#005BFF" stroke-width="0.8" />
+            <!-- 6 Antennas -->
+            <line x1="65" y1="155" x2="38" y2="18" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="80" y1="155" x2="58" y2="14" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="97" y1="155" x2="80" y2="12" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="183" y1="155" x2="200" y2="12" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="200" y1="155" x2="222" y2="14" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <line x1="215" y1="155" x2="242" y2="18" stroke="#1e3060" stroke-width="5" stroke-linecap="round" />
+            <!-- Tips -->
+            <circle cx="38" cy="18" r="7" fill="#005BFF" opacity="0.9" filter="url(#glow_p5)" />
+            <circle cx="58" cy="14" r="7" fill="#005BFF" opacity="0.9" filter="url(#glow_p5)" />
+            <circle cx="80" cy="12" r="7" fill="#19B5FF" opacity="0.9" filter="url(#glow_p5)" />
+            <circle cx="200" cy="12" r="7" fill="#19B5FF" opacity="0.9" filter="url(#glow_p5)" />
+            <circle cx="222" cy="14" r="7" fill="#005BFF" opacity="0.9" filter="url(#glow_p5)" />
+            <circle cx="242" cy="18" r="7" fill="#005BFF" opacity="0.9" filter="url(#glow_p5)" />
+            <!-- LTE badge floating -->
+            <rect x="100" y="130" width="80" height="18" rx="4" fill="rgba(245,158,11,0.15)"
+              stroke="rgba(245,158,11,0.4)" stroke-width="1" />
+            <text x="140" y="142" fill="#F59E0B" font-size="8.5" text-anchor="middle" font-family="JetBrains Mono"
+              font-weight="700">LTE Cat6 · 300 Мбит/с</text>
+            <!-- Shadow -->
+            <ellipse cx="140" cy="210" rx="110" ry="12" fill="#005BFF" opacity="0.12" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-callout"
+      style="background:linear-gradient(90deg,rgba(245,158,11,0.12) 0%,rgba(0,91,255,0.08) 100%); border-color:rgba(245,158,11,0.2); color:#F59E0B;">
+      Интернет, который работает — даже когда все остальное останавливается
+    </div>
+    <span class="pn pn-dark">05 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 6 — AX300 TECH ========== -->
+  <div class="page page-light" id="p6">
+    <div class="page-header-bar-light">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text-dark">ZODIAC</span>
+      </div>
+      <span class="phb-model-dark">AX300 · Технические характеристики</span>
+    </div>
+
+    <div class="tech-content">
+      <!-- LTE Failover Diagram -->
+      <div style="background:var(--navy); border-radius:12px; padding:20px 24px; margin-bottom:16px;">
+        <div
+          style="font-size:10px; font-weight:800; letter-spacing:1px; text-transform:uppercase; color:white; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+          <span style="color:var(--cyan)">◈</span> Схема резервирования LTE (Failover)
+        </div>
+        <div class="lte-flow">
+          <div class="lte-node">
+            <div class="lte-node-box n-internet">🌐</div>
+            <div class="lte-node-label">Основной<br>интернет</div>
+          </div>
+          <div style="color:rgba(255,255,255,0.25); font-size:18px;">→</div>
+          <div class="lte-node">
+            <div class="lte-node-box n-router">📦<br><span style="font-size:8px; color:#7BA8FF;">AX300</span></div>
+            <div class="lte-node-label">Роутер<br>AX300</div>
+          </div>
+          <div style="color:rgba(255,255,255,0.25); font-size:18px;">⇌</div>
+          <div class="lte-node">
+            <div class="lte-node-box n-lte">📶<br><span style="font-size:7px; color:#F59E0B;">LTE Cat6</span></div>
+            <div class="lte-node-label">LTE резерв<br>Auto-Failover</div>
+          </div>
+          <div style="color:var(--cyan); font-size:18px;">→</div>
+          <div class="lte-node">
+            <div class="lte-node-box n-vpn">🔒<br><span style="font-size:7px; color:#A78BFA;">VPN</span></div>
+            <div class="lte-node-label">VPN-туннель</div>
+          </div>
+          <div style="color:var(--cyan); font-size:18px;">→</div>
+          <div class="lte-node">
+            <div class="lte-node-box n-office">🏢<br><span style="font-size:7px; color:#4CAF8B;">Офис</span></div>
+            <div class="lte-node-label">Устройства<br>офиса</div>
+          </div>
+        </div>
+        <div class="failover-badge">⚡ Автоматическое переключение на LTE при потере основного канала</div>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-blue">⚙️</div>
+            <div class="spec-card-title">Аппаратная платформа</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Процессор</span><span
+              class="spec-val">MT7981BA+7976CN+7531AE</span></div>
+          <div class="spec-row"><span class="spec-key">Частота</span><span class="spec-val">1.3 GHz Dual-Core</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">ОЗУ (DDR)</span><span class="spec-val">512 МБ</span></div>
+          <div class="spec-row"><span class="spec-key">Flash (NAND)</span><span class="spec-val">128 МБ</span></div>
+          <div class="spec-row"><span class="spec-key">Питание</span><span class="spec-val">DC 12V</span></div>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon" style="background:rgba(245,158,11,0.1); color:#B45309;">📶</div>
+            <div class="spec-card-title">LTE-модуль</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Категория LTE</span><span class="spec-val">Cat6</span></div>
+          <div class="spec-row"><span class="spec-key">Загрузка</span><span class="spec-val">до 300 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">Выгрузка</span><span class="spec-val">до 50 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">LTE TDD</span><span class="spec-val">B38/B40/B41</span></div>
+          <div class="spec-row"><span class="spec-key">LTE FDD</span><span class="spec-val">B1/B3/B8</span></div>
+          <div class="spec-row"><span class="spec-key">GSM</span><span class="spec-val">900 / 1800 МГц</span></div>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-cyan">📡</div>
+            <div class="spec-card-title">Беспроводная сеть</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Стандарт</span><span class="spec-val">IEEE
+              802.11b/g/n/a/ac/ax</span></div>
+          <div class="spec-row"><span class="spec-key">Диапазоны</span><span class="spec-val">2.4 ГГц + 5.8 ГГц</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">2.4 ГГц</span><span class="spec-val">574 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">5 ГГц</span><span class="spec-val">2402 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">Ширина канала</span><span class="spec-val">до 160 МГц</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">MU-MIMO</span><span class="spec-val">2×2 / 3×3</span></div>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-green">🔒</div>
+            <div class="spec-card-title">Порты и SIM</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">WAN-порт</span><span class="spec-val">1× Gigabit Ethernet</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">LAN-порты</span><span class="spec-val">4× Gigabit Ethernet</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">SIM-карта</span><span class="spec-val">Внешняя 25×15 мм</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">Антенны</span><span class="spec-val">6× 5 дБи + LTE</span></div>
+          <div class="spec-row"><span class="spec-key">WPA3</span><span class="spec-val">✓ SAE</span></div>
+          <div class="spec-row"><span class="spec-key">VPN</span><span class="spec-val">IPSec / WireGuard / SSTP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <span class="pn pn-light">06 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 7 — AX310 HERO ========== -->
+  <div class="page page-dark" id="p7">
+    <div class="grid-overlay"></div>
+    <div class="glow-circle"
+      style="width:500px;height:500px;background:radial-gradient(circle,rgba(25,181,255,0.15) 0%,transparent 70%);bottom:-100px;right:-100px;">
+    </div>
+
+    <div class="page-header-bar">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text">ZODIAC</span>
+      </div>
+      <span class="phb-model">AX310 · 7981A05</span>
+    </div>
+
+    <div style="padding: 28px 48px 0; position:relative; z-index:5;">
+      <div class="product-segment-label cyan-label">● Корпоративная точка доступа</div>
+      <div class="product-h1">Enterprise Wi-Fi для<br>высокой плотности устройств</div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start;">
+        <div>
+          <p class="product-desc">AX310 обеспечивает надежный беспроводной доступ для требовательных бизнес-сред.
+            Поддержка PoE, централизованное управление и высокая плотность — идеально для офисов, отелей, кафе и
+            торговых площадей.</p>
+
+          <div class="badges-grid">
+            <div class="badge">
+              <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 6c0 0 4-4 11-4s11 4 11 4" />
+              </svg>
+              Wi-Fi 6
+            </div>
+            <div class="badge" style="border-color:rgba(25,181,255,0.35); color:var(--cyan);">⚡ PoE 802.3af</div>
+            <div class="badge">🖥 Контроллер</div>
+            <div class="badge">⚡ AX3000</div>
+            <div class="badge">🛡 WPA3</div>
+            <div class="badge" style="border-color:rgba(25,181,255,0.3); color:var(--cyan);">👥 High Density</div>
+          </div>
+
+          <ul class="benefits-list">
+            <li>Высокая плотность подключений — OFDMA + MU-MIMO</li>
+            <li>PoE питание 802.3af/at — простая установка</li>
+            <li>Централизованное управление через контроллер</li>
+            <li>Гостевой Wi-Fi с Captive Portal</li>
+            <li>Скорость до 3 раз выше, чем Wi-Fi 5</li>
+            <li>3 варианта корпуса: стандарт / IP65 / IP67</li>
+          </ul>
+
+          <div class="use-cases">
+            <span class="use-case-chip">Офис</span>
+            <span class="use-case-chip">Отель</span>
+            <span class="use-case-chip">Коворкинг</span>
+            <span class="use-case-chip">HoReCa</span>
+            <span class="use-case-chip">ТЦ / Ретейл</span>
+          </div>
+        </div>
+
+        <div style="display:flex; align-items:center; justify-content:center; position:relative;">
+          <div
+            style="position:absolute; width:300px; height:300px; background:radial-gradient(circle,rgba(25,181,255,0.2) 0%,transparent 70%); border-radius:50%;">
+          </div>
+          <svg width="260" height="260" viewBox="0 0 260 260">
+            <defs>
+              <radialGradient id="apg2" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#1a3560" />
+                <stop offset="100%" stop-color="#0a1525" />
+              </radialGradient>
+              <filter id="glow_p7">
+                <feGaussianBlur stdDeviation="8" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+              <filter id="glow_p7b">
+                <feGaussianBlur stdDeviation="3" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Outer mounting ring -->
+            <circle cx="130" cy="125" r="110" fill="#10192a" stroke="rgba(25,181,255,0.15)" stroke-width="1.5" />
+            <!-- Main body -->
+            <circle cx="130" cy="125" r="90" fill="#141d2e" stroke="rgba(25,181,255,0.25)" stroke-width="2" />
+            <!-- Ventilation pattern -->
+            <circle cx="130" cy="125" r="75" fill="none" stroke="rgba(25,181,255,0.06)" stroke-width="1"
+              stroke-dasharray="5 5" />
+            <circle cx="130" cy="125" r="58" fill="none" stroke="rgba(25,181,255,0.06)" stroke-width="1"
+              stroke-dasharray="4 4" />
+            <circle cx="130" cy="125" r="42" fill="none" stroke="rgba(25,181,255,0.06)" stroke-width="1"
+              stroke-dasharray="3 3" />
+            <!-- Inner highlight -->
+            <circle cx="130" cy="125" r="28" fill="rgba(25,181,255,0.08)" stroke="rgba(25,181,255,0.25)"
+              stroke-width="2" />
+            <!-- LED ring (glowing) -->
+            <circle cx="130" cy="125" r="14" fill="rgba(25,181,255,0.15)" stroke="rgba(25,181,255,0.4)"
+              stroke-width="1.5" filter="url(#glow_p7b)" />
+            <!-- Center LED -->
+            <circle cx="130" cy="125" r="8" fill="#19B5FF" opacity="0.9" filter="url(#glow_p7)" />
+            <circle cx="130" cy="125" r="4" fill="white" opacity="0.8" />
+            <!-- Mounting points -->
+            <circle cx="130" cy="38" r="5" fill="#1a2a40" stroke="rgba(25,181,255,0.3)" stroke-width="1.2" />
+            <circle cx="52" cy="82" r="5" fill="#1a2a40" stroke="rgba(25,181,255,0.3)" stroke-width="1.2" />
+            <circle cx="208" cy="82" r="5" fill="#1a2a40" stroke="rgba(25,181,255,0.3)" stroke-width="1.2" />
+            <!-- PoE label -->
+            <rect x="100" y="205" width="60" height="18" rx="4" fill="rgba(25,181,255,0.12)"
+              stroke="rgba(25,181,255,0.3)" stroke-width="1" />
+            <text x="130" y="217" fill="#19B5FF" font-size="8" text-anchor="middle" font-family="JetBrains Mono"
+              font-weight="700">PoE 802.3af</text>
+            <!-- Signal waves -->
+            <circle cx="130" cy="125" r="100" fill="none" stroke="rgba(25,181,255,0.04)" stroke-width="1.5" />
+            <!-- Shadow -->
+            <ellipse cx="130" cy="240" rx="80" ry="9" fill="#19B5FF" opacity="0.1" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-callout" style="border-color:rgba(25,181,255,0.2);">
+      Создан для стабильной работы в самых требовательных пространствах
+    </div>
+    <span class="pn pn-dark">07 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 8 — AX310 TECH ========== -->
+  <div class="page page-light" id="p8">
+    <div class="page-header-bar-light">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text-dark">ZODIAC</span>
+      </div>
+      <span class="phb-model-dark">AX310 · Технические характеристики</span>
+    </div>
+
+    <div class="tech-content">
+      <div class="specs-grid" style="margin-bottom:14px;">
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-cyan">📡</div>
+            <div class="spec-card-title">Беспроводная сеть</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Стандарт</span><span class="spec-val">IEEE
+              802.11b/g/n/a/ac/ax</span></div>
+          <div class="spec-row"><span class="spec-key">Диапазоны</span><span class="spec-val">2.4 ГГц + 5.8 ГГц</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">2.4 ГГц</span><span class="spec-val">574 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">5 ГГц</span><span class="spec-val">2402 Мбит/с</span></div>
+          <div class="spec-row"><span class="spec-key">Ширина канала</span><span class="spec-val">до 160 МГц</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">Антенны</span><span class="spec-val">Встроенные 2.4×2 /
+              5.8×3</span></div>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-blue">⚙️</div>
+            <div class="spec-card-title">Аппаратная платформа</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Процессор</span><span
+              class="spec-val">MT7981BA+7976CN+7531AE</span></div>
+          <div class="spec-row"><span class="spec-key">Частота</span><span class="spec-val">1.3 GHz Dual-Core</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">ОЗУ (DDR)</span><span class="spec-val">512 МБ</span></div>
+          <div class="spec-row"><span class="spec-key">Flash (NOR)</span><span class="spec-val">32 МБ</span></div>
+          <div class="spec-row"><span class="spec-key">MU-MIMO</span><span class="spec-val">2×2 / 3×3</span></div>
+          <div class="spec-row"><span class="spec-key">OFDMA</span><span class="spec-val">✓</span></div>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon" style="background:rgba(25,181,255,0.1); color:#0891B2;">⚡</div>
+            <div class="spec-card-title">Питание и порты</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">PoE</span><span class="spec-val">802.3at / 802.3af</span></div>
+          <div class="spec-row"><span class="spec-key">Блок питания</span><span class="spec-val">DC 12V</span></div>
+          <div class="spec-row"><span class="spec-key">WAN-порт</span><span class="spec-val">1× Gigabit Ethernet</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">LAN-порт</span><span class="spec-val">1× Gigabit Ethernet</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">Проводные стандарты</span><span class="spec-val">IEEE
+              802.3/u/ab</span></div>
+          <div class="spec-row"><span class="spec-key">Индикация</span><span class="spec-val">LED: PWR / LAN /
+              WAN</span></div>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-card-header">
+            <div class="spec-card-icon icon-green">🔒</div>
+            <div class="spec-card-title">Управление и безопасность</div>
+          </div>
+          <div class="spec-row"><span class="spec-key">Шифрование</span><span class="spec-val">WPA/WPA2/WPA3-SAE</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">Межсетевой экран</span><span class="spec-val">SPI +
+              DoS-защита</span></div>
+          <div class="spec-row"><span class="spec-key">Контроллер Wi-Fi</span><span class="spec-val">✓
+              Централизованный</span></div>
+          <div class="spec-row"><span class="spec-key">Captive Portal</span><span class="spec-val">✓ Гостевой
+              хотспот</span></div>
+          <div class="spec-row"><span class="spec-key">VPN</span><span class="spec-val">IPSec / WireGuard / SSTP</span>
+          </div>
+          <div class="spec-row"><span class="spec-key">VLAN</span><span class="spec-val">IEEE 802.1Q</span></div>
+        </div>
+      </div>
+
+      <!-- Deployment Scenarios -->
+      <div style="margin-bottom:12px;">
+        <div
+          style="font-size:9px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--navy); margin-bottom:10px; display:flex; align-items:center; gap:8px;">
+          <span style="color:var(--blue);">◈</span> Сценарии развертывания
+        </div>
+        <div class="deploy-grid">
+          <div class="deploy-card">
+            <div class="deploy-icon">🏢</div>
+            <div class="deploy-name">Офис</div>
+            <div class="deploy-desc">Высокая плотность рабочих мест, бесшовный роуминг</div>
+          </div>
+          <div class="deploy-card">
+            <div class="deploy-icon">🏨</div>
+            <div class="deploy-name">Отель</div>
+            <div class="deploy-desc">Гостевой Wi-Fi, авторизация, изоляция клиентов</div>
+          </div>
+          <div class="deploy-card">
+            <div class="deploy-icon">☕</div>
+            <div class="deploy-name">HoReCa</div>
+            <div class="deploy-desc">Captive Portal, лимиты скорости, быстрое подключение</div>
+          </div>
+          <div class="deploy-card">
+            <div class="deploy-icon">🛍</div>
+            <div class="deploy-name">Ретейл / ТЦ</div>
+            <div class="deploy-desc">Массовые подключения, аналитика, POS-системы</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enclosure options -->
+      <div class="spec-card" style="padding:14px 18px;">
+        <div style="display:flex; align-items:center; gap:8px; margin-bottom:10px;">
+          <div class="spec-card-icon icon-orange" style="width:24px;height:24px;font-size:12px;">🏗</div>
+          <span class="spec-card-title">Варианты корпуса</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px;">
+          <div
+            style="background:rgba(14,27,58,0.04); border-radius:7px; padding:10px 12px; border:1px solid rgba(14,27,58,0.07);">
+            <div style="font-size:10px; font-weight:700; color:var(--navy); margin-bottom:3px;">Стандарт</div>
+            <div style="font-size:9px; color:var(--gray);">Пластиковый корпус для помещений</div>
+          </div>
+          <div
+            style="background:rgba(14,27,58,0.04); border-radius:7px; padding:10px 12px; border:1px solid rgba(14,27,58,0.07);">
+            <div style="font-size:10px; font-weight:700; color:var(--navy); margin-bottom:3px;">IP65</div>
+            <div style="font-size:9px; color:var(--gray);">Пылебрызгозащищенный корпус</div>
+          </div>
+          <div
+            style="background:rgba(0,91,255,0.05); border-radius:7px; padding:10px 12px; border:1px solid rgba(0,91,255,0.12);">
+            <div style="font-size:10px; font-weight:700; color:var(--navy); margin-bottom:3px;">IP67 Metal</div>
+            <div style="font-size:9px; color:var(--gray);">Антивандальный водонепроницаемый</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <span class="pn pn-light">08 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 9 — COMPARISON ========== -->
+  <div class="page page-navy" id="p9">
+    <div class="grid-overlay"></div>
+
+    <div class="page-header-bar">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text">ZODIAC</span>
+      </div>
+      <span class="phb-model">Сравнение решений</span>
+    </div>
+
+    <div style="padding: 28px 48px 20px; position:relative; z-index:5;">
+      <div class="section-eyebrow">Выбор устройства</div>
+      <div class="section-h2">Сравните решения</div>
+      <div class="section-sub">Найдите оптимальное сетевое устройство для вашей задачи</div>
+    </div>
+
+    <div style="padding: 0 48px; position:relative; z-index:5;">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th style="width:180px;">Характеристика</th>
+            <th class="product-col th-z100">
+              <div class="model-header-cell">
+                <div class="model-header-name" style="color:#4CAF8B;">Z-100AX</div>
+                <div class="model-header-code">7621R03</div>
+              </div>
+            </th>
+            <th class="product-col th-ax300">
+              <div class="model-header-cell">
+                <div class="model-header-name" style="color:#7BA8FF;">AX300</div>
+                <div class="model-header-code">7981R120</div>
+              </div>
+            </th>
+            <th class="product-col th-ax310">
+              <div class="model-header-cell">
+                <div class="model-header-name" style="color:#19B5FF;">AX310</div>
+                <div class="model-header-code">7981A05</div>
+              </div>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="feature-col">Сегмент</td>
+            <td class="product-col" style="color:#4CAF8B; font-weight:700;">Дом / СМБ</td>
+            <td class="product-col" style="color:#7BA8FF; font-weight:700;">Бизнес</td>
+            <td class="product-col" style="color:#19B5FF; font-weight:700;">Enterprise</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Wi-Fi стандарт</td>
+            <td class="product-col">Wi-Fi 6 (802.11ax)</td>
+            <td class="product-col">Wi-Fi 6 (802.11ax)</td>
+            <td class="product-col">Wi-Fi 6 (802.11ax)</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Скорость</td>
+            <td class="product-col">до 3000 Мбит/с</td>
+            <td class="product-col">до 3000 Мбит/с</td>
+            <td class="product-col">до 3000 Мбит/с</td>
+          </tr>
+          <tr>
+            <td class="feature-col">VPN (IPSec/WireGuard)</td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td class="feature-col">LTE-резерв</td>
+            <td class="product-col"><span class="dash">—</span></td>
+            <td class="product-col"><span class="check">✓</span> Cat6</td>
+            <td class="product-col"><span class="dash">—</span></td>
+          </tr>
+          <tr>
+            <td class="feature-col">SIM-карта</td>
+            <td class="product-col"><span class="dash">—</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="dash">—</span></td>
+          </tr>
+          <tr>
+            <td class="feature-col">PoE-питание</td>
+            <td class="product-col"><span class="dash">—</span></td>
+            <td class="product-col"><span class="dash">—</span></td>
+            <td class="product-col"><span class="check">✓</span> 802.3af/at</td>
+          </tr>
+          <tr>
+            <td class="feature-col">USB-модем (3G/4G)</td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="dash">—</span></td>
+            <td class="product-col"><span class="dash">—</span></td>
+          </tr>
+          <tr>
+            <td class="feature-col">Порты Ethernet</td>
+            <td class="product-col">1 WAN + 4 LAN</td>
+            <td class="product-col">1 WAN + 4 LAN</td>
+            <td class="product-col">1 WAN + 1 LAN</td>
+          </tr>
+          <tr>
+            <td class="feature-col">Контроллер Wi-Fi</td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td class="feature-col">Captive Portal</td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td class="feature-col">Корпус IP65/IP67</td>
+            <td class="product-col"><span class="dash">—</span></td>
+            <td class="product-col"><span class="dash">—</span></td>
+            <td class="product-col"><span class="check">✓</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Selector -->
+      <div style="margin-top:20px;">
+        <div
+          style="font-size:9px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--gray); margin-bottom:12px;">
+          ◈ Помощник в выборе</div>
+        <div class="selector-grid">
+          <div class="selector-card sel-green">
+            <div class="selector-label" style="color:#4CAF8B;">Для дома и малого офиса</div>
+            <div class="selector-model">Z-100AX</div>
+            <div class="selector-for">Дом, умный дом, малый бизнес — высокая скорость + VPN + USB-модем</div>
+          </div>
+          <div class="selector-card sel-blue">
+            <div class="selector-label" style="color:#7BA8FF;">Для бизнеса с резервом</div>
+            <div class="selector-model">AX300</div>
+            <div class="selector-for">Офис, ритейл, удаленные объекты — LTE Cat6 failover, непрерывная связь</div>
+          </div>
+          <div class="selector-card sel-cyan">
+            <div class="selector-label" style="color:#19B5FF;">Для корпоративной среды</div>
+            <div class="selector-model">AX310</div>
+            <div class="selector-for">Отели, кафе, коворкинг, торговые центры — PoE, контроллер, высокая плотность</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <span class="pn pn-dark">09 / 10</span>
+  </div>
+
+  <!-- ========== PAGE 10 — BRAND ========== -->
+  <div class="page page-dark" id="p10">
+    <div class="grid-overlay"></div>
+    <div class="glow-circle"
+      style="width:600px;height:600px;background:radial-gradient(circle,rgba(0,91,255,0.2) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);">
+    </div>
+
+    <div class="page-header-bar">
+      <div class="phb-logo">
+        <div class="phb-logo-icon">Z✦</div>
+        <span class="phb-logo-text">ZODIAC</span>
+      </div>
+      <span class="phb-model">за пределами границ</span>
+    </div>
+
+    <div class="brand-hero">
+      <div style="display:inline-flex; align-items:center; gap:12px; margin-bottom:20px;">
+        <div style="width:1px; height:24px; background:linear-gradient(180deg, transparent, var(--cyan), transparent);">
+        </div>
+        <span
+          style="font-size:9px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--cyan);">Enterprise
+          Networking Solutions</span>
+        <div style="width:1px; height:24px; background:linear-gradient(180deg, transparent, var(--cyan), transparent);">
+        </div>
+      </div>
+      <div class="brand-h1">Надежная сетевая<br>инфраструктура<br>для современного бизнеса</div>
+      <p class="brand-sub">ZODIAC разрабатывает сетевое оборудование для домашних, бизнес- и корпоративных сред. Наша
+        миссия — надежное подключение без компромиссов.</p>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">🛡</div>
+        <div class="value-name">Надежность</div>
+        <div class="value-desc">Оборудование, которому доверяют — 24/7 без сбоев и перебоев</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">⚡</div>
+        <div class="value-name">Производительность</div>
+        <div class="value-desc">Wi-Fi 6 AX3000 — максимальная скорость для всех устройств</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🔒</div>
+        <div class="value-name">Безопасность</div>
+        <div class="value-desc">WPA3, IPSec, WireGuard — защита на уровне предприятия</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">📈</div>
+        <div class="value-name">Масштабируемость</div>
+        <div class="value-desc">Единая экосистема от дома до корпоративного предприятия</div>
+      </div>
+    </div>
+
+    <!-- Product line summary -->
+    <div style="padding: 0 48px; margin-bottom:24px; position:relative; z-index:5;">
+      <div
+        style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); border-radius:12px; padding:16px 24px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:0;">
+        <div style="padding:0 20px 0 0; border-right:1px solid rgba(255,255,255,0.07);">
+          <div
+            style="font-size:8px; font-weight:700; letter-spacing:2px; color:#4CAF8B; text-transform:uppercase; margin-bottom:4px;">
+            Дом / СМБ</div>
+          <div style="font-size:14px; font-weight:800; color:white; margin-bottom:2px;">Z-100AX</div>
+          <div style="font-size:9px; color:var(--gray); font-family:'JetBrains Mono',monospace;">Wi-Fi 6 · AX3000 · VPN
+            · USB</div>
+        </div>
+        <div style="padding:0 20px; border-right:1px solid rgba(255,255,255,0.07); text-align:center;">
+          <div
+            style="font-size:8px; font-weight:700; letter-spacing:2px; color:#7BA8FF; text-transform:uppercase; margin-bottom:4px;">
+            Бизнес</div>
+          <div style="font-size:14px; font-weight:800; color:white; margin-bottom:2px;">AX300</div>
+          <div style="font-size:9px; color:var(--gray); font-family:'JetBrains Mono',monospace;">Wi-Fi 6 · LTE Cat6 ·
+            SIM · VPN</div>
+        </div>
+        <div style="padding:0 0 0 20px; text-align:right;">
+          <div
+            style="font-size:8px; font-weight:700; letter-spacing:2px; color:#19B5FF; text-transform:uppercase; margin-bottom:4px;">
+            Enterprise</div>
+          <div style="font-size:14px; font-weight:800; color:white; margin-bottom:2px;">AX310</div>
+          <div style="font-size:9px; color:var(--gray); font-family:'JetBrains Mono',monospace;">Wi-Fi 6 · PoE ·
+            Controller · WPA3</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-row">
+      <div class="contact-box">
+        <div class="contact-label">Веб-сайт</div>
+        <div class="contact-value">???</div>
+      </div>
+      <div class="contact-box">
+        <div class="contact-label">Связаться с нами</div>
+        <div class="contact-value">???</div>
+      </div>
+      <div class="contact-box" style="display:flex; align-items:center; gap:16px; justify-content:center;">
+        <div class="qr-placeholder">QR<br>код</div>
+        <div>
+          <div class="contact-label">Документация</div>
+          <div style="font-size:9px; color:var(--gray);">Сканируйте для<br>технических данных</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="brand-footer">
+      <div class="bf-tagline">ZODIAC — за пределами границ</div>
+      <div class="bf-copy">© 2026 ZODIAC. Все права защищены?</div>
+    </div>
+
+    <span class="pn pn-dark"></span>
+  </div>
+
+</body>
+
+</html>
